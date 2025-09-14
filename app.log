@@ -1,0 +1,25 @@
+nohup: ignoring input
+ * Serving Flask app 'main'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://169.254.0.21:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 847-651-172
+127.0.0.1 - - [12/Sep/2025 16:48:19] "GET /api/automation/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2025 16:48:19] "GET /api/automation/pending-emails HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2025 16:48:19] "GET /favicon.ico HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2025 16:48:24] "GET /api/automation/configure HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2025 17:51:16] "[31m[1mPOST /api/automation/check-emails HTTP/1.1[0m" 400 -
+127.0.0.1 - - [12/Sep/2025 17:51:27] "[31m[1mPOST /api/automation/check-emails HTTP/1.1[0m" 400 -
+127.0.0.1 - - [12/Sep/2025 17:51:29] "GET /api/automation/pending-emails HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2025 17:51:32] "GET /api/automation/configure HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2025 17:51:35] "GET /api/automation/configure HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2025 18:22:26] "[31m[1mPOST /api/automation/check-emails HTTP/1.1[0m" 400 -
+127.0.0.1 - - [12/Sep/2025 18:22:27] "GET /api/automation/pending-emails HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2025 18:22:28] "GET /api/automation/configure HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2025 18:22:33] "GET /api/automation/configure HTTP/1.1" 200 -
+127.0.0.1 - - [12/Sep/2025 18:22:35] "GET /api/automation/configure HTTP/1.1" 200 -
